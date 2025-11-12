@@ -4,4 +4,4 @@ npm install styled-components @mui/material @mui/lab @mui/icons-material @emotio
 
 
  server --> 
-npm install bcrypt cors dotevv express json webtoken mongoose nodemon 
+npm install bcrypt cors dotenv express json webtoken mongoose nodemon 
